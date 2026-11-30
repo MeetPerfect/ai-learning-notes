@@ -1,0 +1,8 @@
+# 临时文件
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# 抓取过程中的原始 RSS 缓存
+.cache/

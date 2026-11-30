@@ -1,0 +1,23 @@
+# AI 技术学习笔记
+
+自动抓取 Anthropic 与 OpenAI 官方技术博客，每 3 天整理一期 Markdown 学习笔记。
+
+- 每期按发布时间倒序混排两个信源的文章
+- 每篇包含：核心内容要点、技术关键词、工程启示
+- 同步产出飞书云文档（同一内容，便于移动端阅读）
+
+## 信源
+
+| 来源 | RSS 地址 |
+|---|---|
+| Anthropic（Claude Blog 镜像） | https://tim-hilde.github.io/anthropic-rss/rss.xml |
+| OpenAI News（官方） | https://openai.com/news/rss.xml |
+
+## 笔记目录
+
+笔记文件存放于 `notes/`，文件名格式 `YYYY-MM-DD.md`，与飞书文档内容一致。
+
+## 期次索引
+
+<!-- AUTO-INDEX:START -->
+<!-- AUTO-INDEX:END -->
