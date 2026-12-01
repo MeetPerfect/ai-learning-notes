@@ -20,4 +20,5 @@
 ## 期次索引
 
 <!-- AUTO-INDEX:START -->
+- [2026-12-01](notes/2026-12-01.md) · 3 篇（Anthropic 0 / OpenAI 3）
 <!-- AUTO-INDEX:END -->
