@@ -20,6 +20,7 @@
 ## 期次索引
 
 <!-- AUTO-INDEX:START -->
+- [2026-12-07](notes/2026-12-07.md) · 2 篇（Anthropic 0 / OpenAI 2）
 - [2026-12-04](notes/2026-12-04.md) · 14 篇（Anthropic 3 / OpenAI 11）
 - [2026-12-01](notes/2026-12-01.md) · 3 篇（Anthropic 0 / OpenAI 3）
 <!-- AUTO-INDEX:END -->
